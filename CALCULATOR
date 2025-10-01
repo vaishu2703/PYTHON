@@ -1,0 +1,9 @@
+num1 = int(input("Enter the value : "))
+num2 = int(input("Enter the value : "))
+
+##print("the addition is : ",num1+num2)
+
+print(f"the Addition is : {num1} + {num2} = {num1+num2}")
+print(f"the Subtraction is : {num1} - {num2} = {num1-num2}")
+print(f"the Multiplication is : {num1} * {num2} = {num1*num2}")
+print(f"the Division is : {num1} / {num2} = {num1/num2}")
